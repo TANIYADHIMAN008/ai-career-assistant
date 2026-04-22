@@ -1,0 +1,211 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f6e27a, #f4c95d);
+}
+
+/* ===== MAIN ===== */
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+/* ===== TOGGLE BUTTONS ===== */
+.toggle {
+  margin-bottom: 20px;
+}
+
+.toggle button {
+  margin: 5px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  background: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.toggle button:hover {
+  transform: scale(1.05);
+}
+
+.toggle button.active {
+  border: 2px solid black;
+}
+
+/* ===== CHAT ===== */
+.chat-container {
+  width: 420px;
+  height: 360px;
+  margin: auto;
+  background: #0d0d0d;
+  border-radius: 20px;
+  padding: 15px;
+  overflow-y: auto;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.message {
+  padding: 10px 14px;
+  margin: 6px;
+  border-radius: 12px;
+  max-width: 75%;
+  word-wrap: break-word;
+}
+
+.user {
+  background: #4caf50;
+  color: white;
+  margin-left: auto;
+}
+
+.bot {
+  background: #2f2f2f;
+  color: white;
+  margin-right: auto;
+}
+
+/* INPUT */
+.input-box {
+  margin-top: 10px;
+}
+
+.input-box input {
+  width: 260px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.input-box button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: black;
+  color: white;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.input-box button:hover {
+  opacity: 0.8;
+}
+
+/* ===== RESUME ===== */
+.card {
+  width: 450px;
+  margin: auto;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+/* FILE INPUT */
+.card input[type="file"] {
+  margin-bottom: 10px;
+}
+
+/* TEXTAREA */
+textarea {
+  width: 100%;
+  height: 110px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  resize: none;
+  margin-top: 10px;
+}
+
+/* BUTTON */
+.card button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+.card button:hover {
+  opacity: 0.85;
+}
+
+/* ===== RESULT CARD ===== */
+.result-card {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 15px;
+  text-align: left;
+}
+
+/* ===== SCORE BAR ===== */
+.score-box {
+  margin-bottom: 15px;
+}
+
+.progress {
+  width: 100%;
+  height: 25px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  color: white;
+  text-align: center;
+  line-height: 25px;
+  font-weight: bold;
+  transition: width 0.6s ease;
+}
+
+/* ===== SKILLS ===== */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.skill {
+  padding: 6px 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.skill.matched {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.skill.missing {
+  background: #ffebee;
+  color: #c62828;
+}
+
+/* ===== EMPTY TEXT ===== */
+.empty {
+  color: gray;
+  font-size: 14px;
+}
+
+/* ===== SCROLLBAR ===== */
+.chat-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-container::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 10px;
+}
